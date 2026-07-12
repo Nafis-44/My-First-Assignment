@@ -42,7 +42,11 @@ div .nafis{
     cursor: pointer;
     padding: 15px 35px;
 }
+
+
 /* banner section */
+
+
 header{
     background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(./image/banner.jpg);
     height: 90vh;
@@ -66,16 +70,21 @@ header{
 .topper, p{
     font-size: 30px;
 }
+
+/* Secure and spot part */
+
 .photo{
     padding: 80px 0;
 }
 
 .photo-column{
     display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 40px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
     width: 80%;
     margin: 0 auto;
+    padding: 20px;
+    max-width: 1320px;
 }
 .photo, h1{
     text-align: center;
@@ -83,14 +92,23 @@ header{
     margin-bottom: 40px;
 }
 .speaker{
-    background: white;
+    width: 100%;
+    max-width: 644px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     text-align: left;
-    align-items: center;
-    padding-left: ;
-    padding-right: 20px;
 }
+
 .speaker, img{
-    display: block;
+   display: block;
+   width: 100%;
+   height: auto;
+
+   object-fit: cover;
+   border-radius: 8px;
 }
 .speaker,p{
     color: gray;
@@ -99,8 +117,7 @@ header{
 .speaker, span{
     color: #4F46E5;
     font-size: 12px;
-    margin-left: 14px;
-    text-align: left;
+    margin-bottom: 8px;
 }
 .speaker, h3{
     font-size: 25px;
@@ -116,19 +133,21 @@ header{
     margin: auto;
     padding-top:15px ;
 }
+
 .part-1{
     display: grid;
-    align-items: center;
+    text-align: center;
     padding-top: 10px;
 }
 .part-2{
     display: grid;
     grid-template-columns: repeat(3,1fr);
     margin-top: 15px;
-    background: transparent;
+    background: white;
     text-align: left;
-    gap: 15px;
-    padding-top: 10px;
+    align-items: left;
+    box-sizing: border-box;
+    padding: 20px;
 }
 .part-1 p{
     color: #575757;
@@ -159,7 +178,7 @@ height: 300px;
     color:#2563EB ;
 }
 .easy-part{
-    background-color:#E5E7EB ;
+    background-color: #E5E7EB;
 }
 .part-btn{
     border: 2px solid #2563EB;
@@ -191,6 +210,10 @@ height: 300px;
 .unic-part-1{
     background-color: #E5E7EB;
 }
+
+/* Extra Section */
+
+
 .countdown {
     text-align: center;
     padding: 60px 20px;
@@ -266,6 +289,11 @@ height: 300px;
     color: #555;
     margin: 0;
 }
+
+
+  /* footer section */
+
+
 footer{
     display: flex;
     justify-content: space-between;
